@@ -1,0 +1,9 @@
+build/
+release/
+*.exe
+*.dll
+*.obj
+*.pdb
+*.ilk
+*.user
+.vs/
